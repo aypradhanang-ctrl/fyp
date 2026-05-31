@@ -1,0 +1,191 @@
+{
+    "New World Cichlids": [
+        "African Cichlids",
+        "Angelfish",
+        "Barbs",
+        "Freshwater Plants",
+        "Large Catfish",
+        "Loaches",
+        "Plecos"
+    ],
+    "African Cichlids": [
+        "Barbs",
+        "Large Catfish",
+        "Loaches",
+        "New World Cichlids",
+        "Plecos"
+    ],
+    "Angelfish": [
+        "Cory Cats",
+        "Fancy Goldfish",
+        "Freshwater Plants",
+        "Gouramis",
+        "Guppies",
+        "Killifish",
+        "New World Cichlids",
+        "Platies",
+        "Plecos",
+        "Rainbowfish",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Barbs": [
+        "African Cichlids",
+        "Fancy Goldfish",
+        "Freshwater Plants",
+        "Gouramis",
+        "Guppies",
+        "Hatches",
+        "Large Catfish",
+        "Loaches",
+        "Mollies",
+        "New World Cichlids",
+        "Plecos",
+        "Rainbowfish",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Bettas": [],
+    "Cory Cats": [
+        "Angelfish",
+        "Freshwater Plants",
+        "Hatches",
+        "Killifish",
+        "Large Catfish",
+        "Loaches",
+        "Mollies",
+        "Platies",
+        "Plecos",
+        "Rainbowfish",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Danios": [
+        "Freshwater Plants",
+        "Large Catfish",
+        "Loaches",
+        "Mollies",
+        "Platies",
+        "Plecos",
+        "Rainbowfish",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Discus Fish": [
+        "Freshwater Plants",
+        "Mollies",
+        "Plecos",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Fancy Goldfish": [
+        "Angelfish",
+        "Barbs",
+        "Freshwater Plants",
+        "Plecos"
+    ],
+    "Gouramis": [
+        "Angelfish",
+        "Barbs",
+        "Freshwater Plants",
+        "Rasboras",
+        "Sharks",
+        "Tetras"
+    ],
+    "Guppies": [
+        "Angelfish",
+        "Barbs",
+        "Freshwater Plants",
+        "Tetras"
+    ],
+    "Hatches": [
+        "Barbs",
+        "Cory Cats"
+    ],
+    "Killifish": [
+        "Angelfish",
+        "Cory Cats"
+    ],
+    "Large Catfish": [
+        "African Cichlids",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "New World Cichlids"
+    ],
+    "Loaches": [
+        "African Cichlids",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "New World Cichlids"
+    ],
+    "Mollies": [
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish"
+    ],
+    "Platies": [
+        "Angelfish",
+        "Cory Cats",
+        "Danios"
+    ],
+    "Plecos": [
+        "African Cichlids",
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish",
+        "Fancy Goldfish",
+        "New World Cichlids"
+    ],
+    "Rainbowfish": [
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios"
+    ],
+    "Rasboras": [
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish",
+        "Gouramis"
+    ],
+    "Sharks": [
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish",
+        "Gouramis"
+    ],
+    "Tetras": [
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish",
+        "Gouramis",
+        "Guppies"
+    ],
+    "Freshwater Plants": [
+        "Angelfish",
+        "Barbs",
+        "Cory Cats",
+        "Danios",
+        "Discus Fish",
+        "Fancy Goldfish",
+        "Gouramis",
+        "Guppies",
+        "New World Cichlids"
+    ]
+}

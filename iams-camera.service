@@ -1,0 +1,16 @@
+[Unit]
+Description=IAMS Raspberry Pi Camera Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/IAMS/raspberry-pi-camera
+EnvironmentFile=/home/pi/.env
+ExecStart=/usr/bin/python3 /home/pi/IAMS/raspberry-pi-camera/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
